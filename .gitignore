@@ -1,0 +1,4 @@
+fake.csv
+true.csv
+*.pkl
+__pycache__/
